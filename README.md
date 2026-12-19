@@ -1,71 +1,79 @@
 ### <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=46&pause=5000&color=4EA1FF&center=true&vCenter=true&width=1000&lines=Maryam+Mahmood" />
+
+<p align="center">
+  <h4 align="center">AWS & Cloud Infrastructure • Linux • Cloud Security</h4>
 </p>
-<!-- <h1 align="center"><strong>Maryam Mahmood</strong></h1> -->
+
+<strong>
 <p align="center">
- <h4 align="center"> Learning Enterprise Networking • Developing Practical Network Solutions</h4>
-</p><strong>
-<p align="center">
-<a href="mailto:immaryammahmood@outlook.com">Email</a> •
-<a href="https://www.linkedin.com/in/maryam-mahmood2811/">LinkedIn</a> •
-<a href="https://www.credly.com/users/maryam-net">Credly</a>
+  <a href="mailto:immaryammahmood@outlook.com">Email</a> •
+  <a href="https://www.linkedin.com/in/maryam-mahmood2811/">LinkedIn</a> •
+  <a href="https://www.credly.com/users/maryam-net">Credly</a> 
+  <!-- <a href="https://builder.aws.com/community/@immaryammahmood">AWS Builder Center</a> -->
 </p>
 </strong>
-<!-- <br> -->
 
 ---
 
-### About Me 
+### About Me
 
-Curiosity is what led me to networking, and it's what keeps me learning every day. I enjoy understanding how networks are designed, how devices communicate, and how reliable infrastructure is built.
+Curiosity is what drew me to cloud computing, and it's what keeps me learning. I enjoy exploring how AWS services work together, how cloud infrastructure is built, and how systems can be made secure and reliable.
 
-I'm currently learning Cisco CCNA v7 through Cisco Networking Academy and applying those concepts by developing enterprise networking projects. 
+My main interest is cloud infrastructure, especially AWS. I'm learning how cloud services fit together, how infrastructure is configured, and how to keep systems secure and running.
+
+I also work on my Linux and networking fundamentals, and enjoy getting hands-on with labs and practical setups rather than only studying the theory.
 
 ### Currently Learning
 
-- Cisco CCNA v7 – Introduction to Networks (ITN)
-- Enterprise Networking & Infrastructure
-- Routing & Switching Implementation
-- Linux Fundamentals & System Administration
-- Network Security Fundamentals
-- Python for Network Automation
+- AWS – IAM, EC2, S3 & VPC
+- Cloud Infrastructure & AWS Services
+- Linux Essentials & System Administration
+- Networking Fundamentals
+- Cloud Security & Identity Management
+- Infrastructure Automation
 
 ### What I'm Working On
 
-- Building a comprehensive library of [CCNA-LABS](https://github.com/immaryammahmood/CCNA-LABS)
-- Desgining & Configuring **Enterprise Networking Projects** 
-- Deepening practical networking skills through **Packet Tracer Simulations**
-- Learning **Network Automation** with Python
-  
+- Practising AWS services through **Skill Builder and Cloud Quest**
+- Building and documenting small cloud projects
+- Working with Linux, networking and system configuration
+- Experimenting with Python-based AI agents using **DNotifier**
+
+### Technologies & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=aws,linux,python,git,github,vscode" />
+</p>
+
+<!-- ### Community & Events
+
+- AWS Community Days and AWS Student Builder Group events
+- AWS re:Invent Watch & Build Party
+- Microsoft AI Skills Fest 2026
+- Learning from technical sessions, workshops and other community events -->
+
 ---
 
 ### Badges & Course Certificates
 
 <br>
-
 <p align="center">
-<a href="https://www.credly.com/badges/75508359-47fe-4dd8-87d0-f5ef31258bbc/public_url">
-  <img width="100" height="100" alt="Network Technician Career Path" src="https://github.com/user-attachments/assets/e55e2969-666f-4558-84e4-22b178a1cc36"/>
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.credly.com/badges/dd76b74b-109f-468c-a28b-6483ca1f410a/public_url">
-  <img width="100" height="100" alt="Network Support and Security" src="https://github.com/user-attachments/assets/b0ac7ac6-ef5b-4228-9ab2-72258440b21a" />
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.credly.com/badges/bfe66451-196b-447b-ba40-7905bdd33078/public_url">
-  <img width="100" height="100" alt="Network Addressing and Basic Troubleshooting" src="https://github.com/user-attachments/assets/d7c14d74-dade-419d-8de9-49126197fdcc" />
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.credly.com/badges/675ea5f2-2071-42b5-a03d-c52a4ca30d25/public_url">
- <img width="100" height="100"" alt="Networking Devices and Initial Configuration" src="https://github.com/user-attachments/assets/bb77e3dd-9cb8-45df-8cb9-a20c68fc2e94" />
-</a>
-&nbsp;&nbsp;
-
-<a href="https://www.credly.com/badges/fc7635f0-55b8-4ca8-8ca1-c990796c19de/public_url">
-   <img width="100" height="100" alt="Networking Basics" src="https://github.com/user-attachments/assets/985bb7b3-e071-44f7-8f4e-4f6859160e1d" />
-</a>
+  &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/fc7635f0-55b8-4ca8-8ca1-c990796c19de/public_url">
+    <img width="100" height="100" alt="Networking Basics" src="https://github.com/user-attachments/assets/985bb7b3-e071-44f7-8f4e-4f6859160e1d"/>
+  </a>
+ &nbsp;&nbsp;
+  <a href="https://www.credly.com/badges/69b46213-6028-4a67-814c-4865deddcf4e/public_url">
+  <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7ec83186-7dfc-487e-9107-0414ce5448b7" />
+  </a>
+   &nbsp;
+ <a href="https://www.credly.com/badges/0aa47bbc-4314-4d12-8ba7-135b7750a19a/public_url">
+   <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/64727e82-8d59-4b71-a6b6-70d652552032" />
+   </a>
+<a href=" https://www.credly.com/badges/69b46213-6028-4a67-814c-4865deddcf4e/public_url">
+  <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/5d73126d-7aa2-4c02-84df-d179080681f4" />
+  </a>
+  
 </p>
 
 <br>
@@ -78,19 +86,19 @@ I'm currently learning Cisco CCNA v7 through Cisco Networking Academy and applyi
 
 ---
 
- ### Let's connect and grow together in the networking community! 🌐
+### Let's Connect ☁️
+
 <br>
 
 <div align="center">
-<div align="center">
-<a href="https://www.linkedin.com/in/maryam-mahmood2811/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
-<a href="mailto:immaryammahmood@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white"></a>
-<a href="https://www.credly.com/users/maryam-net" target="_blank">
-  <img src="https://img.shields.io/badge/Credly-075E45?style=flat-square&logo=credly&logoColor=white">
-</a></div>
-</div>
+  <a href="https://www.linkedin.com/in/maryam-mahmood2811/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:immaryammahmood@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=flat-square&logo=microsoft-outlook&logoColor=white"></a>
+  <a href="https://www.credly.com/users/maryam-net" target="_blank"><img src="https://img.shields.io/badge/Credly-075E45?style=flat-square&logo=credly&logoColor=white"></a>
+<a href="https://skillsprofile.skillbuilder.aws/user/maryamm/cloudquest" target="_blank">
+  <img src="https://img.shields.io/badge/AWS%20Skill%20Builder-E47911?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Skill Builder">
+</a>
 
-<!-- <p align="center">
-<img src="https://komarev.com/ghpvc/?username=immaryammahmood&label=Profile%20Views&color=58A6FF&style=flat-square" />
-<img src="https://img.shields.io/github/followers/immaryammahmood?label=Followers&style=flat-square&color=58A6FF" />
-</p> -->
+<a href="https://builder.aws.com/community/@immaryammahmood" target="_blank">
+  <img src="https://img.shields.io/badge/AWS%20Builder%20Center-7A00BD?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Builder Center">
+</a>
+</div>
